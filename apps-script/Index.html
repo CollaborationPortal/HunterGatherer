@@ -471,14 +471,18 @@ h1, h2, h3 { font-family: Calibri, Carlito, "Segoe UI", Candara, sans-serif; mar
   color: var(--ink);
 }
 #turn-dock .dock-copy h3 {
-  margin: 0 0 .25rem;
+  margin: 0;
   font-size: clamp(1.5rem, 4.3vmin, 4.3rem);
+  /* Same line-height as the body. "normal" follows the font's own metrics and
+     on some computers is tight enough that a second line overlaps the first. */
+  line-height: 1.35;
   color: #2a1d12;
 }
 #turn-dock .dock-copy p {
   margin: 0 0 .55rem;
   color: #3b2a1a;
   font-size: clamp(1.2rem, 2.8vmin, 2.8rem);
+  line-height: 1.35;
   white-space: pre-line;
 }
 #turn-dock .dock-copy.card-mode h3 {
